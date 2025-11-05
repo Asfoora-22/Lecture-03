@@ -1,0 +1,21 @@
+#myheading{
+    background-color: black;
+}
+#tooheading{
+    background-color: blue;
+}
+#loveheading{
+    background-color: blueviolet;
+}
+#ourheading{
+    background-color: aqua;
+}
+/* to enlarge the width of a table */
+table,tr,th,td{
+    border : 5px soild black;
+}
+table{
+    width: 0cqmax;
+    margin: 0cqh;
+    font-size: xx-large;
+}
